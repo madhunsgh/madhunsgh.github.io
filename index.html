@@ -1,124 +1,147 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" style="scroll-behavior: smooth;">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alex Rivera | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Alex Rivera, a Web Developer & Designer building clean, user-friendly, and responsive websites.">
+    <title>Alex Rivera | Web Developer & Designer</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Navigation Bar -->
-  <header>
-    <nav class="container">
-      <div class="logo">Alex Rivera</div>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="container" aria-label="Main Navigation">
+            <a href="#" class="logo">Alex Rivera</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container">
-      <h1>Hi, I'm Alex Rivera.</h1>
-      <p>Web Developer & Designer building clean, user-friendly websites.</p>
-      <a href="#contact" class="btn">Get In Touch</a>
-    </div>
-  </section>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Hi, I'm Alex Rivera.</h1>
+                <p>Web Developer &amp; Designer building clean, user-friendly websites.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+            </div>
+        </section>
 
-  <!-- About / Bio Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2>About Me</h2>
-      <p>
-        I am a passionate developer with a focus on front-end design and responsive layouts. 
-        I enjoy turning complex problems into simple, beautiful, and intuitive interfaces. 
-        When I'm not coding, you can find me reading, hiking, or exploring local coffee shops.
-      </p>
-    </div>
-  </section>
+        <!-- About / Bio Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Me</h2>
+                <p>
+                    I am a passionate developer with a focus on front-end design and responsive layouts. 
+                    I enjoy turning complex problems into simple, beautiful, and intuitive interfaces. 
+                    When I'm not coding, you can find me reading, hiking, or exploring local coffee shops.
+                </p>
+            </div>
+        </section>
 
-  <!-- Resume Section -->
-  <section id="resume" class="section bg-light">
-    <div class="container">
-      <h2>Resume</h2>
-      <div class="resume-grid">
-        
-        <!-- Experience Column -->
-        <div class="resume-column">
-          <h3>Experience</h3>
-          <div class="resume-item">
-            <h4>Junior Web Developer</h4>
-            <span class="date">2025 – Present | Creative Studio</span>
-            <p>Built responsive client websites using HTML, CSS, and modern layout techniques.</p>
-          </div>
-          <div class="resume-item">
-            <h4>Design Intern</h4>
-            <span class="date">2024 – 2025 | TechStart Inc.</span>
-            <p>Assisted the UI team with wireframes, landing pages, and accessibility testing.</p>
-          </div>
+        <!-- Resume Section -->
+        <section id="resume" class="section bg-light">
+            <div class="container">
+                <h2>Resume</h2>
+                <div class="resume-grid">
+                    
+                    <!-- Experience Column -->
+                    <div class="resume-column">
+                        <h3>Experience</h3>
+                        <div class="resume-item">
+                            <h4>Junior Web Developer</h4>
+                            <span class="date">2025 – Present | Creative Studio</span>
+                            <p>Built responsive client websites using HTML, CSS, and modern layout techniques.</p>
+                        </div>
+                        <div class="resume-item">
+                            <h4>Design Intern</h4>
+                            <span class="date">2024 – 2025 | TechStart Inc.</span>
+                            <p>Assisted the UI team with wireframes, landing pages, and accessibility testing.</p>
+                        </div>
+                    </div>
+
+                    <!-- Education & Skills Column -->
+                    <div class="resume-column">
+                        <h3>Education</h3>
+                        <div class="resume-item">
+                            <h4>B.S. in Computer Science</h4>
+                            <span class="date">2020 – 2024 | State University</span>
+                            <p>Focused on web technologies, software engineering, and human-computer interaction.</p>
+                        </div>
+
+                        <h3>Skills</h3>
+                        <ul class="skills-list" aria-label="Technical Skills">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>Responsive Design</li>
+                            <li>Git &amp; GitHub</li>
+                            <li>UI/UX Basics</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>Featured Projects</h2>
+                <div class="project-grid">
+                    
+                    <article class="card">
+                        <h3>Task Manager App</h3>
+                        <p>A clean daily task tracker built with semantic HTML and CSS Grid.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                            <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h3>Local Cafe Website</h3>
+                        <p>A mobile-first menu and location webpage designed for a neighborhood bakery.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                            <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h3>Weather Dashboard</h3>
+                        <p>A minimal interface displaying daily forecasts and temperature cards.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                            <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact & Footer -->
+    <footer id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Interested in working together? Send me an email at <a href="mailto:alex@example.com">alex@example.com</a></p>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a> |
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+            <p class="copyright">&copy; 2026 Alex Rivera. All rights reserved.</p>
         </div>
-
-        <!-- Education & Skills Column -->
-        <div class="resume-column">
-          <h3>Education</h3>
-          <div class="resume-item">
-            <h4>B.S. in Computer Science</h4>
-            <span class="date">2020 – 2024 | State University</span>
-            <p>Focused on web technologies, software engineering, and human-computer interaction.</p>
-          </div>
-
-          <h3>Skills</h3>
-          <div class="skills-list">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>Responsive Design</span>
-            <span>Git & GitHub</span>
-            <span>UI/UX Basics</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="section">
-    <div class="container">
-      <h2>Featured Projects</h2>
-      <div class="project-grid">
-        
-        <div class="card">
-          <h3>Task Manager App</h3>
-          <p>A clean daily task tracker built with semantic HTML and CSS Grid.</p>
-        </div>
-
-        <div class="card">
-          <h3>Local Cafe Website</h3>
-          <p>A mobile-first menu and location webpage designed for a neighborhood bakery.</p>
-        </div>
-
-        <div class="card">
-          <h3>Weather Dashboard</h3>
-          <p>A minimal interface displaying daily forecasts and temperature cards.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact & Footer -->
-  <footer id="contact">
-    <div class="container">
-      <h2>Contact</h2>
-      <p>Interested in working together? Send me an email at <a href="mailto:alex@example.com">alex@example.com</a></p>
-      <p class="copyright">&copy; 2026 Alex Rivera. All rights reserved.</p>
-    </div>
-  </footer>
+    </footer>
 
 </body>
 </html>
